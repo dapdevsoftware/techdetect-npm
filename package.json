@@ -1,0 +1,45 @@
+{
+  "name": "techdetect",
+  "version": "1.0.0",
+  "description": "Lightweight client for the TechDetect Technology Detection API — detect technologies used by any website",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc && node scripts/build-esm.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "technology-detection",
+    "wappalyzer",
+    "techdetect",
+    "web-technologies",
+    "website-analysis",
+    "tech-stack",
+    "builtwith"
+  ],
+  "author": "DapDev Software",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dapdevsoftware/techdetect-npm.git"
+  },
+  "homepage": "https://github.com/dapdevsoftware/techdetect-npm#readme",
+  "bugs": {
+    "url": "https://github.com/dapdevsoftware/techdetect-npm/issues"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.2",
+    "typescript": "^5.7.0"
+  }
+}
